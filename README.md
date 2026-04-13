@@ -72,7 +72,7 @@ Guess: 7 → Correct 🎉
 
 ## 👨‍💻 Author
 
-**Sonu (AIML Student)**
+**Shaik Yusaf(AIML Student)**
 
 ---
 
